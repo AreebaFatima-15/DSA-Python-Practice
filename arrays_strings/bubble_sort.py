@@ -1,0 +1,11 @@
+
+numbers = [5, 2, 8, 1, 3]
+n = len(numbers)
+for i in range(n):
+    for j in range(0, n - i - 1):
+
+        if numbers[j] > numbers[j + 1]:
+            numbers[j], numbers[j + 1] = numbers[j + 1], numbers[j]
+print("Sorted Array:", numbers)
+#Time complexity: O(n²) in average and worst cases
+#Space complexity: O(1).
